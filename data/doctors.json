@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Amit Sharma",
+    "speciality": "Cardiologist",
+    "fee": 500,
+    "availability": "Monday to Friday"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Priya Singh",
+    "speciality": "Dermatologist",
+    "fee": 400,
+    "availability": "Monday to Saturday"
+  }
+]
