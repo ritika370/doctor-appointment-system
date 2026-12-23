@@ -1,0 +1,11 @@
+Doctor Appointment System
+
+console.log("Doctor Appointment System Loaded");
+
+function welcomeMessage() {
+    alert("Welcome to Doctor Appointment System!");
+}
+
+function bookAppointment() {
+    alert("Your appointment booking started!");
+}
