@@ -8,9 +8,135 @@
   },
   {
     "id": 2,
-    "name": "Dr. Priya Singh",
+    "name": "Dr. Priya Patel",
     "speciality": "Dermatologist",
     "fee": 400,
+    "availability": "Monday to Saturday"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Rahul Verma",
+    "speciality": "Neurologist",
+    "fee": 700,
+    "availability": "Monday to Friday"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Sneha Gupta",
+    "speciality": "Pediatrician",
+    "fee": 450,
+    "availability": "Tuesday to Sunday"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Rajesh Kumar",
+    "speciality": "Orthopedic",
+    "fee": 600,
+    "availability": "Monday to Saturday"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Anjali Singh",
+    "speciality": "Gynecologist",
+    "fee": 550,
+    "availability": "Monday to Friday"
+  },
+  {
+    "id": 7,
+    "name": "Dr. Vikash Das",
+    "speciality": "Dentist",
+    "fee": 300,
+    "availability": "Monday to Saturday"
+  },
+  {
+    "id": 8,
+    "name": "Dr. Neha Mishra",
+    "speciality": "Ophthalmologist",
+    "fee": 400,
+    "availability": "Tuesday to Saturday"
+  },
+  {
+    "id": 9,
+    "name": "Dr. Arjun Mehta",
+    "speciality": "ENT Specialist",
+    "fee": 450,
+    "availability": "Monday to Friday"
+  },
+  {
+    "id": 10,
+    "name": "Dr. Pooja Roy",
+    "speciality": "Psychiatrist",
+    "fee": 650,
+    "availability": "Monday to Saturday"
+  },
+  {
+    "id": 11,
+    "name": "Dr. Sandeep Jain",
+    "speciality": "General Physician",
+    "fee": 300,
+    "availability": "Monday to Sunday"
+  },
+  {
+    "id": 12,
+    "name": "Dr. Kavita Rao",
+    "speciality": "Endocrinologist",
+    "fee": 600,
+    "availability": "Monday to Friday"
+  },
+  {
+    "id": 13,
+    "name": "Dr. Manish Sahu",
+    "speciality": "Urologist",
+    "fee": 550,
+    "availability": "Tuesday to Saturday"
+  },
+  {
+    "id": 14,
+    "name": "Dr. Ritu Mohanty",
+    "speciality": "Oncologist",
+    "fee": 800,
+    "availability": "Monday to Friday"
+  },
+  {
+    "id": 15,
+    "name": "Dr. Karan Malhotra",
+    "speciality": "Pulmonologist",
+    "fee": 500,
+    "availability": "Monday to Saturday"
+  },
+  {
+    "id": 16,
+    "name": "Dr. Swati Nair",
+    "speciality": "Nutritionist",
+    "fee": 350,
+    "availability": "Monday to Friday"
+  },
+  {
+    "id": 17,
+    "name": "Dr. Deepak Mishra",
+    "speciality": "Nephrologist",
+    "fee": 650,
+    "availability": "Tuesday to Sunday"
+  },
+  {
+    "id": 18,
+    "name": "Dr. Meera Das",
+    "speciality": "Rheumatologist",
+    "fee": 600,
+    "availability": "Monday to Saturday"
+  },
+  {
+    "id": 19,
+    "name": "Dr. Aman Gupta",
+    "speciality": "Gastroenterologist",
+    "fee": 550,
+    "availability": "Monday to Friday"
+  },
+  {
+    "id": 20,
+    "name": "Dr. Nisha Sharma",
+    "speciality": "Physiotherapist",
+    "fee": 350,
     "availability": "Monday to Saturday"
   }
 ]
