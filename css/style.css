@@ -1,4 +1,4 @@
-/* Doctor Appointment System */
+/* Doctor Appointment System Styles */
 
 * {
     margin: 0;
@@ -8,6 +8,66 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f5f7fa;
+    background-color: #f4f8fc;
     color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #087e8b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #05636d;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+button {
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #05636d;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #05636d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
 }
