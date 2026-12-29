@@ -4,21 +4,20 @@ function welcomeMessage() {
     alert("Welcome to Doctor Appointment System!");
 }
 
-function bookAppointment() {
-    alert("Your appointment booking started!");
+function bookAppointment(id, name) {
+    alert("Appointment booking started for " + name);
 }
 
-// Display all doctors
 async function loadDoctors() {
     const doctorList = document.getElementById("doctor-list");
 
     if (!doctorList) return;
 
     try {
-        const response = await fetch("data/doctors.json");
+        const response = await fetch("./data/doctors.json");
 
         if (!response.ok) {
-            throw new Error("Unable to load doctors");
+            throw new Error("Doctors data not found");
         }
 
         const doctors = await response.json();
@@ -31,19 +30,22 @@ async function loadDoctors() {
 
             card.innerHTML = `
                 <h3>${doctor.name}</h3>
-                <p>Specialization: ${doctor.specialization}</p>
-                <p>Experience: ${doctor.experience}</p>
-                <button onclick="bookAppointment()">
-                    Book Appointment
-                </button>
+                <p><strong>Speciality:</strong> ${doctor.speciality}</p>
+                <p><strong>Consultation Fee:</strong> ₹${doctor.fee}</p>
+                <p><strong>Availability:</strong> ${doctor.availability}</p>
+                <button class="book-btn">Book Appointment</button>
             `;
+
+            card.querySelector("button").addEventListener("click", () => {
+                bookAppointment(doctor.id, doctor.name);
+            });
 
             doctorList.appendChild(card);
         });
 
     } catch (error) {
-        doctorList.innerHTML = "Doctors could not be loaded.";
         console.error(error);
+        doctorList.innerHTML = "<p>Unable to load doctors. Please try again.</p>";
     }
 }
 
