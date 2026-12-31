@@ -22,7 +22,7 @@
     <main>
         <h2>Appointment Form</h2>
 
-        <form>
+        <form onsubmit="bookAppointment(event)">
             <label>Patient Name:</label>
             <input type="text" placeholder="Enter your name">
 
@@ -30,11 +30,18 @@
             <input type="email" placeholder="Enter your email">
 
             <label>Phone Number:</label>
-            <input type="tel" placeholder="Enter phone number">
-
+            <input type="tel" placeholder="Enter phone number" required>
+            <label>Select Doctor:</label>
+<select required>
+    <option value="">Choose Doctor</option>
+    <option>Dr. Sharma</option>
+    <option>Dr. Priya</option>
+    <option>Dr. Rahul</option>
+</select>
             <label>Appointment Date:</label>
             <input type="date">
-
+            <label>Appointment Time:</label>
+<input type="time" required/>
             <button type="submit">Book Appointment</button>
         </form>
     </main>
@@ -42,6 +49,6 @@
     <footer>
         <p>© 2026 Doctor Appointment System</p>
     </footer>
-
+<script src="./js/script.js"></script>
 </body>
 </html>
